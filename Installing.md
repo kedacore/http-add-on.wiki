@@ -66,4 +66,4 @@ helm upgrade kedahttp ./charts/keda-add-ons-http \
 
 ## Next Steps
 
-Now that you're finished installing KEDA and the HTTP Add On, please proceed to the [walkthrough](./walkthrough.md) to test out your new installation.
+Now that you're finished installing KEDA and the HTTP Add On, please proceed to [Getting Started](./Getting-Started) to test out your new installation.
