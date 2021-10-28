@@ -15,7 +15,7 @@ Before you install any of these components, you need to install KEDA. Below are 
 ```console
 helm repo add kedacore https://kedacore.github.io/charts
 helm repo update
-helm install keda kedacore/keda --namespace ${NAMESPACE} --set watchNamespace=${NAMESPACE}
+helm install keda kedacore/keda --create-namespace --namespace ${NAMESPACE} --set watchNamespace=${NAMESPACE}
 ```
 
 ## Install via Helm Chart
