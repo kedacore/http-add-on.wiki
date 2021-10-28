@@ -10,7 +10,7 @@
 ## Getting Started
 
 - [Installing](./installing) (do this before the "Getting started" document)
-- [Walkthrough](https://github.com/kedacore/http-add-on/wiki/Getting-Started)
+- [Getting Started](https://github.com/kedacore/http-add-on/wiki/Getting-Started)
 
 ## For Contributors
 
